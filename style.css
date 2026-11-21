@@ -1326,13 +1326,13 @@ nav button{
     margin: 0;
 }
 .logo-text-medlegal p{
-    font-size: 18px;
-    font-weight: 500;
-    line-height: 30px;
+   font-size: 18px;
+    font-weight: 400;
+    line-height: 20px;
     font-family: 'Open Sans', sans-serif;
-    color: var(--gray-color);
+    color: var(--text-color);
+    margin-top: 15px;
     text-align: left;
-    margin: 0;
 }
   .skew-medlegal{
     width:100%;
