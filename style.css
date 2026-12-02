@@ -1341,6 +1341,12 @@ nav button{
     left:0px;
     background: linear-gradient(to left bottom, #f0edec 49%, #f2f7fd 50%);
   }
+  .video-medlegal iframe{
+    aspect-ratio: 16 / 9; 
+    width: 100%; 
+    height: auto; 
+    display:block ;
+  }
 /* end section Ai */
 /* section acerca de nosotros */
 
